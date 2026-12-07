@@ -2,9 +2,9 @@
 
 A one-page personal profile website built with pure HTML and CSS, using only the layout techniques covered in my course (floats, clear, inline-block, percentage widths). A practice project made after finishing the CSS layout section.
 
-**Live Demo:** [View the website](https://your-live-demo-link-here)
+**Live Demo:** [View the website](https://portfoliopage-ruby-sigma.vercel.app/)
 
-![Screenshot of the profile page](assets/imgs/screenshot.png)
+![Design of the portfolio page](design/design_img.jpeg)
 
 ## Sections
 
@@ -56,7 +56,7 @@ A one-page personal profile website built with pure HTML and CSS, using only the
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/scriptedbymohammed/<repo-name>.git
+git clone https://github.com/scriptedbymohammed/portfolioPage.git
 ```
 
 2. Open the project folder.
