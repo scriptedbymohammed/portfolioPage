@@ -31,9 +31,7 @@ body{
     border: 5px solid #296daa;
 }
 
-.left-border{
-    border-left: 8px solid #296393;
-}
+
 
 .btn {
     float: left;
@@ -118,7 +116,7 @@ hr{
     padding: 15px;
 }
 
-#about .info .info-text p , #skills p,#experience .job .desc,#contact .container p{
+#about .info .info-text p , #skills p,#experience .experience-card .desc,#contact .container p{
     font-size: 18px;
     font-weight: 400;
     color: #333333;
@@ -159,31 +157,36 @@ hr{
 }
 
 
-#experience .job{
+#experience .experience-card{
     margin: 20px 0;
     border-radius: 4px;
     padding: 18px;
+    border: 1px solid #eef2f7; 
+    border-left: 4px solid #0b63ad;  
+    border-radius: 12px;  
+    background-color: #f8fafc;   
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
 }
 
-#experience .job img{
+#experience .experience-card img{
     float: left;
     width: 80px;
     margin: 20px 18px 15px 0;
 }
 
-#experience .job .job-info{
+#experience .experience-card .experience-info{
     float: left;
     padding: 20px;
 }
 
 
-#experience .job .job-info h3{
+#experience .experience-card .experience-info h3{
     color:#4B4D51;
     font-size: 19px; 
     font-weight: 600;
 }
 
-#experience .job .job-info p{
+#experience .experience-card .experience-info p{
     color:#B9D6E8;
     margin: 8px 0;
     font-size: 18px;
